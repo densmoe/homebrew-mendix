@@ -1,6 +1,6 @@
 cask "mendix-studio-pro@11" do
-  version "11.15.0"
-  sha256 "60fa53e954c82424f2da0928705ad28afc217f8e1b1bb6abaa12e2b4df42a75d"
+  version "11.16.0"
+  sha256 "353def8dab8071946970260220206f9b862803736713995c0fcfb78078c6f843"
 
   url "https://artifacts.rnd.mendix.com/modelers/Mendix-#{version}-Mac-Setup.pkg"
   name "Mendix Studio Pro"
@@ -11,5 +11,5 @@ cask "mendix-studio-pro@11" do
 
   pkg "Mendix-#{version}-Mac-Setup.pkg"
 
-  uninstall delete: "/Applications/Mendix Studio Pro 11.15.0 Beta.app"
+  uninstall delete: "/Applications/Mendix Studio Pro 11.16.0 Beta.app"
 end
