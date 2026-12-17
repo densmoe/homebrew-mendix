@@ -30,6 +30,7 @@ jobs:
           tap_path="$(brew --repository)/Library/Taps/${{ github.repository }}"
           mkdir -p "$(dirname "$tap_path")"
           ln -s "$GITHUB_WORKSPACE" "$tap_path"
+          brew trust densmoe/mendix
 
       - name: Lint new casks
         run: |
