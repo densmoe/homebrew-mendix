@@ -38,8 +38,7 @@ jobs:
             name="$(basename "$cask" .rb)"
             brew audit --cask --strict "densmoe/mendix/$name"
           done
-          tap_path="$(brew --repository)/Library/Taps/${{ github.repository }}"
-          find "$tap_path/Casks" -name '*.rb' -print0 | xargs -0 brew style --cask
+          brew style densmoe/mendix
 
       - name: Commit and push
         run: |
