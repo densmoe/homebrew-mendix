@@ -48,13 +48,11 @@ jobs:
             exit 0
           fi
 
-          new_casks=$(git diff --cached --name-only | sed 's|Casks/||;s|\.rb||' | sort)
-          count=$(echo "$new_casks" | wc -l | tr -d ' ')
+          new_casks=$(git diff --cached --name-only | sed 's|Casks/||;s|\.rb||;s|^|- |' | sort)
+          count=$(git diff --cached --name-only | wc -l | tr -d ' ')
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Add ${count} new cask(s)
-
-          $(echo "$new_casks" | sed 's/^/- /')"
+          git commit -m "Add ${count} new cask(s)" -m "$new_casks"
 
           git push origin main
