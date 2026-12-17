@@ -64,5 +64,7 @@ The "Beta" suffix exists because Studio Pro for Mac is still in beta.
 
 - Default branch: `main`
 - GitHub: `densmoe/homebrew-mendix`
-- Never push directly to `main` — use branches and PRs
-- Daily workflow opens PRs for new casks automatically
+- Direct pushes to `main` are allowed. Use a branch and PR if you want CI to run before merge.
+- The daily workflow commits new casks to `main` directly
+
+<!-- claude-allow-direct-push -->
